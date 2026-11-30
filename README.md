@@ -72,28 +72,28 @@ Welcome to my code portal! As a data scientist and software developer with exten
 
 ---
 ### Repository Statistics
-[![Top Langs](https://github-readme-stats-ebon-eta-14.vercel.app/api/top-langs/?username=mrpgmr67&layout=pie&langs_count=14)](https://github.com/mrpgmr67/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mrpgmr67&layout=pie&langs_count=14)](https://github.com/mrpgmr67/github-readme-stats)
 ---
 
 ### Selected Open Repositories:
 
 <a href="https://github.com/mrpgmr67/Introduction-to-R">
-  <img align="center" src="https://github-readme-stats-ebon-eta-14.vercel.app/api/pin/?username=mrpgmr67&repo=Data-Warehousing&theme=dark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=Data-Warehousing&theme=dark" />
 </a>
 <a href="https://github.com/mrpgmr67/Data-analytics-SPSS">
-  <img align="center" src="https://github-readme-stats-ebon-eta-14.vercel.app/api/pin/?username=mrpgmr67&repo=Data-analytics-SPSS&theme=dark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=Data-analytics-SPSS&theme=dark" />
 </a>
 <a href="https://github.com/mrpgmr67/hack-the-machine">
-  <img align="center" src="https://github-readme-stats-ebon-eta-14.vercel.app/api/pin/?username=mrpgmr67&repo=hack-the-machine&theme=dark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=hack-the-machine&theme=dark" />
 </a>
 <a href="https://github.com/mrpgmr67/CICD-Pipeline">
-  <img align="center" src="https://github-readme-stats-ebon-eta-14.vercel.app/api/pin/?username=mrpgmr67&repo=CICD-Pipeline&theme=dark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=CICD-Pipeline&theme=dark" />
 </a>
 <a href="https://github.com/mrpgmr67/random-user-gen">
-  <img align="center" src="https://github-readme-stats-ebon-eta-14.vercel.app/api/pin/?username=mrpgmr67&repo=random-user-gen&theme=dark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=random-user-gen&theme=dark" />
 </a>
 <a href="https://github.com/mrpgmr67/API-Proxy-Server">
-  <img align="center" src="https://github-readme-stats-ebon-eta-14.vercel.app/api/pin/?username=mrpgmr67&repo=API-Proxy-Server&theme=dark" />
+  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=API-Proxy-Server&theme=dark" />
 </a>
 
 [website]: http://pomatto.com
