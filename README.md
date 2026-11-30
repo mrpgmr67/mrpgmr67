@@ -75,27 +75,6 @@ Welcome to my code portal! As a data scientist and software developer with exten
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=mrpgmr67&layout=pie&langs_count=14)](https://github.com/mrpgmr67/github-readme-stats)
 ---
 
-### Selected Open Repositories:
-
-<a href="https://github.com/mrpgmr67/Introduction-to-R">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=Data-Warehousing&theme=dark" />
-</a>
-<a href="https://github.com/mrpgmr67/Data-analytics-SPSS">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=Data-analytics-SPSS&theme=dark" />
-</a>
-<a href="https://github.com/mrpgmr67/hack-the-machine">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=hack-the-machine&theme=dark" />
-</a>
-<a href="https://github.com/mrpgmr67/CICD-Pipeline">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=CICD-Pipeline&theme=dark" />
-</a>
-<a href="https://github.com/mrpgmr67/random-user-gen">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=random-user-gen&theme=dark" />
-</a>
-<a href="https://github.com/mrpgmr67/API-Proxy-Server">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=mrpgmr67&repo=API-Proxy-Server&theme=dark" />
-</a>
-
 [website]: http://pomatto.com
 [youtube]: https://www.youtube.com/channel/UCfpqpNtZf10w4BRImaeniCg
 [linkedin]: https://www.linkedin.com/in/pomatto
