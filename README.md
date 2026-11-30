@@ -76,8 +76,8 @@ Welcome to my code portal! As a data scientist and software developer with exten
 ---
 
 ### Content Links
-[website]: http://pomatto.com
-[youtube]: https://www.youtube.com/channel/UCfpqpNtZf10w4BRImaeniCg
-[linkedin]: https://www.linkedin.com/in/pomatto
-[instagram]: https://instagram.com/mrpgmr
-[twitter]: https://twitter.com/mikepomatto
+- [website]: http://pomatto.com
+- [youtube]: https://www.youtube.com/channel/UCfpqpNtZf10w4BRImaeniCg
+- [linkedin]: https://www.linkedin.com/in/pomatto
+- [instagram]: https://instagram.com/mrpgmr
+- [twitter]: https://twitter.com/mikepomatto
